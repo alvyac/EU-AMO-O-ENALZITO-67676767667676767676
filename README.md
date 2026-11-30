@@ -1,0 +1,3 @@
+# EU-AMO-O-ENALZITO-67676767667676767676
+
+Tira a conta do git neguin
